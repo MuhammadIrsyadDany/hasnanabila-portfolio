@@ -36,14 +36,21 @@ export default function About() {
     { 
       num: '04',
       label: 'Engineering Software', 
-      desc: 'Pemodelan & komputasi teknis pada STM32CubeIDE, PSIM, Proteus VSM, AutoCAD Electrical, serta analisis data teknis di MS Office.',
+      desc: 'Pemodelan & komputasi teknis pada STM32CubeIDE, PSIM, Proteus VSM, dan AutoCAD Electrical untuk perancangan sistem kelistrikan.',
       color: 'from-[#38BDF8] to-[#6366F1]'
+    },
+    { 
+      num: '05',
+      label: 'Administrasi & Operasional', 
+      desc: 'Pengelolaan dokumen, penyusunan laporan teknis & administratif, pengolahan data, serta dokumentasi kegiatan menggunakan Microsoft Office (Word, Excel, PowerPoint) & Google Workspace (Docs, Drive, Form).',
+      color: 'from-[#0284C7] to-[#0EA5E9]'
     },
   ];
 
   const softCompetencies = [
     'Problem Solving Terstruktur',
     'Analytical Thinking',
+    'Penyusunan Laporan & Administrasi',
     'Teamwork & Kolaborasi',
     'Komunikasi Teknis Efektif',
     'Adaptabilitas Cepat',
@@ -64,7 +71,7 @@ export default function About() {
             About <span className="gradient-text">Me</span>
           </h2>
           <p className="mt-3 text-sm sm:text-base text-[#475569] max-w-xl mx-auto">
-            Latar belakang akademik, fokus kompetensi industri, dan dedikasi profesional dalam keandalan sistem kelistrikan & instrumentasi.
+            Latar belakang akademik, fokus kompetensi industri, administrasi operasional, dan dedikasi profesional dalam keandalan sistem kelistrikan & instrumentasi.
           </p>
           <div className="w-16 h-1 bg-gradient-to-r from-[#38BDF8] via-[#0284C7] to-[#818CF8] mx-auto mt-4 rounded-full"></div>
         </div>
@@ -159,7 +166,7 @@ export default function About() {
                   Saya merupakan lulusan D4 Teknik Elektro Industri dari <strong className="text-[#0F172A]">Politeknik Elektronika Negeri Surabaya (PENS)</strong> dengan IPK <strong className="text-[#0284C7]">3,52 / 4,00</strong>. Memiliki bekal praktis dan teoritis yang solid di bidang Electrical Maintenance, Instrumentation, dan Control pada industri pembangkit listrik dan manufaktur berskala besar.
                 </p>
                 <p>
-                  Selain kompetensi teknis, saya tertarik pada bidang <strong className="text-[#0F172A]">administrasi dan operasional</strong>, termasuk pengelolaan dokumen, penyusunan laporan, pengolahan data, dan dokumentasi kegiatan secara teliti dan sistematis.
+                  Selain kompetensi teknis, saya memiliki ketertarikan dan kemampuan di bidang <strong className="text-[#0F172A]">administrasi dan operasional</strong>, meliputi pengelolaan dokumen, penyusunan laporan, pengolahan data, serta dokumentasi kegiatan secara teliti dan sistematis menggunakan <strong className="text-[#0F172A]">Microsoft Office</strong> (Word, Excel, PowerPoint) dan <strong className="text-[#0F172A]">Google Workspace</strong> (Docs, Drive, Form).
                 </p>
                 <p>
                   Berpengalaman dalam pemeliharaan motor listrik industri (preventive & corrective), inspeksi proteksi, kalibrasi instrumen lapangan (transmitter tekanan, sensor suhu RTD, gas analyzer continuous emission), serta perancangan elektronika daya dan software rekayasa seperti <strong className="text-[#0F172A]">STM32CubeIDE, PSIM, Proteus</strong>, dan <strong className="text-[#0F172A]">AutoCAD</strong>.
@@ -198,9 +205,9 @@ export default function About() {
           <div data-reveal data-delay="2" className="lg:col-span-5 flex flex-col gap-3.5">
             <div className="px-1 flex items-center justify-between">
               <span className="text-[11px] font-bold uppercase tracking-wider text-[#64748B] block">
-                Engineering Competency Pillars
+                Core Competency Pillars
               </span>
-              <span className="text-[10px] text-slate-400 font-medium">4 Core Areas</span>
+              <span className="text-[10px] text-slate-400 font-medium">5 Core Areas</span>
             </div>
 
             {competencies.map((comp, idx) => (

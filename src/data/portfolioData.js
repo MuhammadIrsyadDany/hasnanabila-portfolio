@@ -120,7 +120,7 @@ export const portfolioData = {
       ],
     },
     {
-      title: "Microsoft & Productivity",
+      title: "Administrasi & Digital",
       icon: "FileSpreadsheet",
       skills: [
         "Microsoft Word",
@@ -138,9 +138,10 @@ export const portfolioData = {
       ],
     },
     {
-      title: "Soft Skills",
+      title: "Soft Skills & Kompetensi Pendukung",
       icon: "Users",
       skills: [
+        "Penyusunan Laporan",
         "Problem Solving",
         "Analytical Thinking",
         "Communication",
@@ -167,15 +168,27 @@ export const portfolioData = {
       status: "Certified",
     },
     {
-      name: "Pelatihan Sertifikasi Dasar K3 (Ahli K3 Umum Level Pemula)",
-      issuer: "Mita Training (PT Mita Indonesia Berdaya)",
-      period: "November 2026",
-      type: "Occupational Health & Safety",
+      name: "Pendidikan Dasar Ahli K3 Umum Level Pemula",
+      issuer: "Mita Training (PT Mita Indonesia Berdaya) · SKKNI Kepmenaker RI No. 38/2019",
+      period: "22 November 2026",
+      type: "Occupational Health & Safety (6 JP)",
       status: "Completed",
     },
   ],
 
   training: [
+    {
+      title: "Teknik – Pelatihan Pendidikan Dasar Ahli K3 Umum Level Pemula",
+      organizer: "Mita Training (PT Mita Indonesia Berdaya)",
+      period: "November 2026",
+      category: "Occupational Health & Safety",
+    },
+    {
+      title: "Teknik Elektronika – Pelatihan Energy Skill Up #1 : Electrical and Thermal Energy Audit",
+      organizer: "Pusat Pengembangan SDM Ketenagalistrikan, Energi Baru, Terbarukan dan Konservasi Energi",
+      period: "Oktober 2026",
+      category: "Energy Audit & Conservation",
+    },
     {
       title: "Produktivitas – Latihan Keterampilan Manajemen Mahasiswa Tingkat Dasar (LKMM-TD)",
       organizer: "Politeknik Elektronika Negeri Surabaya",
@@ -191,14 +204,8 @@ export const portfolioData = {
     {
       title: "Teknik Elektronika – Pelatihan Desain Layout Berbasis Eagle 2023",
       organizer: "Himpunan Mahasiswa Teknik Elektro Industri PENS",
-      period: "Maret 2023 – Maret 2023",
+      period: "Maret 2023",
       category: "Hardware & PCB Design",
-    },
-    {
-      title: "Pelatihan Sertifikasi Dasar K3 (Ahli K3 Umum Level Pemula)",
-      organizer: "Mita Training (PT Mita Indonesia Berdaya)",
-      period: "November 2026",
-      category: "Occupational Health & Safety",
     },
   ],
 

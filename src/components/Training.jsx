@@ -24,13 +24,13 @@ export default function Training() {
             Training & <span className="gradient-text">Workshops</span>
           </h2>
           <p className="mt-3 text-sm sm:text-base text-[#475569] max-w-xl mx-auto">
-            Pelatihan terstruktur kepemimpinan manajerial organisasi kemahasiswaan dan desain sirkuit elektronika.
+            Pelatihan terstruktur di bidang kepemimpinan manajerial, desain sirkuit elektronika, audit energi, serta keselamatan dan kesehatan kerja (K3).
           </p>
           <div className="w-16 h-1 bg-gradient-to-r from-[#38BDF8] via-[#0284C7] to-[#818CF8] mx-auto mt-4 rounded-full"></div>
         </div>
 
         {/* Training Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 max-w-5xl mx-auto">
           {training.map((item, idx) => (
             <div
               key={idx}
