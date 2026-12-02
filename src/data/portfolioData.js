@@ -167,16 +167,27 @@ export const portfolioData = {
       type: "National Competency Certificate",
       status: "Certified",
     },
-    {
-      name: "Pendidikan Dasar Ahli K3 Umum Level Pemula",
-      issuer: "Mita Training (PT Mita Indonesia Berdaya) · SKKNI Kepmenaker RI No. 38/2019",
-      period: "22 November 2026",
-      type: "Occupational Health & Safety (6 JP)",
-      status: "Completed",
-    },
   ],
 
   training: [
+    {
+      title: "Produktivitas – Latihan Keterampilan Manajemen Mahasiswa Pra-Tingkat Dasar (LKMM Pra-TD)",
+      organizer: "Politeknik Elektronika Negeri Surabaya",
+      period: "September 2023 – Oktober 2023",
+      category: "Management Fundamentals",
+    },
+    {
+      title: "Produktivitas – Latihan Keterampilan Manajemen Mahasiswa Tingkat Dasar (LKMM-TD)",
+      organizer: "Politeknik Elektronika Negeri Surabaya",
+      period: "Maret 2024 – April 2024",
+      category: "Leadership & Organization",
+    },
+    {
+      title: "Teknik Elektronika – Pelatihan Desain Layout Berbasis Eagle 2023",
+      organizer: "Himpunan Mahasiswa Teknik Elektro Industri PENS",
+      period: "Maret 2023",
+      category: "Hardware & PCB Design",
+    },
     {
       title: "Teknik – Pelatihan Pendidikan Dasar Ahli K3 Umum Level Pemula",
       organizer: "Mita Training (PT Mita Indonesia Berdaya)",
@@ -188,24 +199,6 @@ export const portfolioData = {
       organizer: "Pusat Pengembangan SDM Ketenagalistrikan, Energi Baru, Terbarukan dan Konservasi Energi",
       period: "Oktober 2026",
       category: "Energy Audit & Conservation",
-    },
-    {
-      title: "Produktivitas – Latihan Keterampilan Manajemen Mahasiswa Tingkat Dasar (LKMM-TD)",
-      organizer: "Politeknik Elektronika Negeri Surabaya",
-      period: "Maret 2024 – April 2024",
-      category: "Leadership & Organization",
-    },
-    {
-      title: "Produktivitas – Latihan Keterampilan Manajemen Mahasiswa Pra-Tingkat Dasar (LKMM Pra-TD)",
-      organizer: "Politeknik Elektronika Negeri Surabaya",
-      period: "September 2023 – Oktober 2023",
-      category: "Management Fundamentals",
-    },
-    {
-      title: "Teknik Elektronika – Pelatihan Desain Layout Berbasis Eagle 2023",
-      organizer: "Himpunan Mahasiswa Teknik Elektro Industri PENS",
-      period: "Maret 2023",
-      category: "Hardware & PCB Design",
     },
   ],
 
