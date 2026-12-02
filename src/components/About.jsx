@@ -159,6 +159,9 @@ export default function About() {
                   Saya merupakan lulusan D4 Teknik Elektro Industri dari <strong className="text-[#0F172A]">Politeknik Elektronika Negeri Surabaya (PENS)</strong> dengan IPK <strong className="text-[#0284C7]">3,52 / 4,00</strong>. Memiliki bekal praktis dan teoritis yang solid di bidang Electrical Maintenance, Instrumentation, dan Control pada industri pembangkit listrik dan manufaktur berskala besar.
                 </p>
                 <p>
+                  Selain kompetensi teknis, saya tertarik pada bidang <strong className="text-[#0F172A]">administrasi dan operasional</strong>, termasuk pengelolaan dokumen, penyusunan laporan, pengolahan data, dan dokumentasi kegiatan secara teliti dan sistematis.
+                </p>
+                <p>
                   Berpengalaman dalam pemeliharaan motor listrik industri (preventive & corrective), inspeksi proteksi, kalibrasi instrumen lapangan (transmitter tekanan, sensor suhu RTD, gas analyzer continuous emission), serta perancangan elektronika daya dan software rekayasa seperti <strong className="text-[#0F172A]">STM32CubeIDE, PSIM, Proteus</strong>, dan <strong className="text-[#0F172A]">AutoCAD</strong>.
                 </p>
                 <p>

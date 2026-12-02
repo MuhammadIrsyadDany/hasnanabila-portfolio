@@ -5,9 +5,9 @@ export const portfolioData = {
     heroLabel: "ELECTRICAL ENGINEERING | MAINTENANCE | INSTRUMENTATION & CONTROL",
     headline: "Hi, I'm Hasna Nabila",
     shortBio:
-      "Saya merupakan fresh graduate D4 Teknik Elektro Industri dari Politeknik Elektronika Negeri Surabaya (PENS) dengan IPK 3,52/4,00. Memiliki pengalaman di bidang Electrical Maintenance, Instrumentation, dan Control pada lingkungan industri dan pembangkit listrik.",
+      "Saya merupakan fresh graduate D4 Teknik Elektro Industri dari Politeknik Elektronika Negeri Surabaya (PENS) dengan IPK 3,52/4,00. Memiliki pengalaman di bidang Electrical Maintenance, Instrumentation, Control, dan administrasi pada lingkungan industri dan pembangkit listrik.",
     fullBio:
-      "Saya merupakan fresh graduate D4 Teknik Elektro Industri dari Politeknik Elektronika Negeri Surabaya (PENS) dengan IPK 3,52/4,00. Memiliki pengalaman di bidang Electrical Maintenance, Instrumentation, dan Control pada lingkungan industri dan pembangkit listrik. Memiliki ketertarikan dan kompetensi di bidang electrical engineering dan maintenance, serta terampil menggunakan STM32CubeIDE, PSIM, Proteus, AutoCAD, dan Microsoft Office. Memiliki kemampuan problem solving, analytical thinking, teamwork, komunikasi, dan adaptasi, serta berkomitmen untuk terus mengembangkan kompetensi dan berkontribusi dalam meningkatkan keandalan dan efisiensi sistem kelistrikan di lingkungan industri.",
+      "Saya merupakan fresh graduate D4 Teknik Elektro Industri dari Politeknik Elektronika Negeri Surabaya (PENS) dengan IPK 3,52/4,00. Memiliki pengalaman di bidang Electrical Maintenance, Instrumentation, dan Control pada lingkungan industri dan pembangkit listrik. Memiliki ketertarikan dan kompetensi di bidang electrical engineering, maintenance, administrasi, dan operasional. Terampil menggunakan STM32CubeIDE, PSIM, Proteus, AutoCAD, dan Microsoft Office untuk mendukung pengelolaan dokumen, penyusunan laporan, pengolahan data, serta dokumentasi kegiatan. Memiliki kemampuan problem solving, analytical thinking, teamwork, komunikasi, dan adaptasi, serta berkomitmen untuk terus mengembangkan kompetensi dan berkontribusi dalam meningkatkan keandalan dan efisiensi sistem kelistrikan di lingkungan industri.",
     contact: {
       email: "hasnanabilaa25@gmail.com",
       phone: "085706284697",
@@ -166,6 +166,13 @@ export const portfolioData = {
       type: "National Competency Certificate",
       status: "Certified",
     },
+    {
+      name: "Pelatihan Sertifikasi Dasar K3 (Ahli K3 Umum Level Pemula)",
+      issuer: "Mita Training (PT Mita Indonesia Berdaya)",
+      period: "November 2026",
+      type: "Occupational Health & Safety",
+      status: "Completed",
+    },
   ],
 
   training: [
@@ -186,6 +193,12 @@ export const portfolioData = {
       organizer: "Himpunan Mahasiswa Teknik Elektro Industri PENS",
       period: "Maret 2023 – Maret 2023",
       category: "Hardware & PCB Design",
+    },
+    {
+      title: "Pelatihan Sertifikasi Dasar K3 (Ahli K3 Umum Level Pemula)",
+      organizer: "Mita Training (PT Mita Indonesia Berdaya)",
+      period: "November 2026",
+      category: "Occupational Health & Safety",
     },
   ],
 
